@@ -1,0 +1,19 @@
+SHOPPER SPECTRUM - MODEL PERFORMANCE SUMMARY
+==================================================
+
+Clustering Performance:
+  Silhouette Score: 0.616
+  Calinski-Harabasz Score: 3149.72
+  Davies-Bouldin Score: 0.753
+  Stability: ±0.000
+
+Recommendation System Performance:
+  Coverage: 100.00%
+  Diversity Score: 0.948
+  Popularity Bias: 2.80%
+
+Business Impact:
+  Total Revenue: $8,911,407.90
+  Number of Segments: 2
+  High-Value Customers: 3,271
+
